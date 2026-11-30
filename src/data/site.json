@@ -1,45 +1,34 @@
 {
   "config": {
-    "title": "Sotomayor Consulting International",
-    "description": "Landind en Astro",
-    "theme": "dark",
+    "title": "Boost Oxygen Ecuador",
+    "description": "Oxígeno suplementario al 95% en un formato portátil, ligero y listo para usar. Apoyo recreativo para la altura, el deporte y el cansancio diario.",
+    "theme": "green",
     "font": "modern",
-    "copyright": "© 2025 Sotomayor Consulting International"
+    "copyright": "© 2025 Boost Oxygen Ecuador"
   },
   "artist": {
-    "name": "Sotomayor Consulting International",
-    "description": "Firma boutique de consultoría legal, fiscal y tecnológica.",
-    "bio": "Expande tu negocio a EE. UU.",
-    "picture": "/img/perfil.jpg"
+    "name": "Boost Oxygen Ecuador",
+    "description": "Oxígeno suplementario al 95% en un formato portátil, ligero y listo para usar",
+    "bio": "El deporte o el día a día te exigen más",
+    "picture": "/img/Asset-1.png"
   },
   "socials": {
-    "instagram": "https://www.instagram.com/sotomayorconsulting",
-    "facebook": "https://www.facebook.com/SOTOMAYORCONSULTING/",
-    "youtube": "https://www.youtube.com/@sotomayorconsulting",
-    "tiktok": "https://www.tiktok.com/@sotomayor.consulting"
+    "instagram": "https://www.instagram.com/boostoxygenecuador/",
+    "facebook": "https://www.facebook.com/BoostOxygenEcuador/",
+    "youtube": "https://www.youtube.com/@BoostOxygenEcuador"
   },
   "booking": {
-    "email": "servicios@sotomayorconsulting.com"
+    "email": "info@boostoxygenecuador.com"
   },
   "links": [
     {
-      "label": "Agenda tu asesoría gratuita",
-      "url": "https://calnode.sotomayorconsulting.com/book/landing-event",
-      "cover":"/img/covers/calendario.png"
-    },
-    {
-      "label": "Habla con nosotros por WhatsApp",
-      "url": "https://api.whatsapp.com/send?phone=17542252904&text=Hola.%20Me%20gustar%C3%ADa%20pedir%20mas%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Sotomayor%20Consulting.",
+      "label": "Haz tu pedido por whatsapp",
+      "url": "https://wa.me/593994379961",
       "icon": "whatsapp"
     },
     {
-      "label": "Guía: antes de incorporar tu LLC",
-      "url": "https://www.sotomayorconsulting.com/guia-llc-estados-unidos/",
-      "cover": "/img/covers/guia.avif"
-    },
-    {
       "label": "Conoce nuestros servicios",
-      "url": "https://www.sotomayorconsulting.com/",
+      "url": "https://boostoxygenecuador.com/",
       "icon": "website"
     }
   ]
